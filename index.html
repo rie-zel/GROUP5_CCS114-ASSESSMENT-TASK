@@ -1,0 +1,656 @@
+<!Doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenLife | Environmental Awareness Campaign</title>
+  <meta name="description" content="GreenLife is a student-led environmental awareness campaign website built with Bootstrap for CCS114 Web Technologies.">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Fonts: Cormorant Garamond (display), Inter (body), JetBrains Mono (labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <i class="bi bi-tree-fill"></i> Green<span>Life</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent"
+        aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home"><i class="bi bi-house-door"></i> Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about"><i class="bi bi-info-circle"></i> About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#causes"><i class="bi bi-exclamation-triangle"></i> Causes</a></li>
+          <li class="nav-item"><a class="nav-link" href="#action"><i class="bi bi-hand-thumbs-up"></i> Take Action</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery"><i class="bi bi-images"></i> Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact"><i class="bi bi-envelope"></i> Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO / CAROUSEL ============ -->
+  <header id="home">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active" style="background-image:url('forest.webp')">
+          <div class="hero-overlay">
+            <div class="container">
+              <span class="eyebrow"><i class="bi bi-tree"></i> Protect what's left</span>
+              <h1>Our Forests Are<br>Running Out of Time</h1>
+              <p>Every year, millions of hectares of forest disappear. Awareness is the first step toward action.</p>
+              <a href="#causes" class="btn btn-eco btn-lg"><i class="bi bi-arrow-down-circle"></i> See the Causes</a>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item" style="background-image:url('oceanchoking.jpg')">
+          <div class="hero-overlay overlay-ocean">
+            <div class="container">
+              <span class="eyebrow"><i class="bi bi-water"></i> Our oceans are choking</span>
+              <h1>Every Piece of Plastic<br>Tells a Story</h1>
+              <p>Over 8 million tons of plastic enter our oceans every single year. It's time to turn the tide.</p>
+              <a href="#action" class="btn btn-eco btn-lg"><i class="bi bi-hand-thumbs-up"></i> Take Action</a>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item" style="background-image:url('environmental-sustainability.webp')">
+          <div class="hero-overlay overlay-energy">
+            <div class="container">
+              <span class="eyebrow"><i class="bi bi-lightning-charge"></i> A cleaner tomorrow</span>
+              <h1>Choose Clean,<br>Choose Renewable</h1>
+              <p>Clean energy sources like wind and solar are key to slowing down climate change.</p>
+              <a href="#gallery" class="btn btn-eco btn-lg"><i class="bi bi-images"></i> View Gallery</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ ABOUT / STATS SECTION ============ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="section-eyebrow"><i class="bi bi-leaf"></i> About the Campaign</span>
+          <h2 class="section-title">Why Environmental Awareness Matters</h2>
+          <p class="section-text">
+            GreenLife is a student-led initiative created for our CCS114 Web Technologies midterm project.
+            Our goal is simple: help people understand how everyday choices affect the planet, and show that
+            small, consistent actions can add up to real change.
+          </p>
+          <p class="section-text">
+            The numbers below aren't meant to scare you &mdash; they're meant to show why this topic
+            deserves our attention, starting today.
+          </p>
+          <a href="#causes" class="btn btn-outline-eco"><i class="bi bi-arrow-right-circle"></i> Explore the Issues</a>
+        </div>
+        <div class="col-lg-6">
+          <div class="row row-cols-2 g-3">
+            <div class="col">
+              <div class="stat-card">
+                <i class="bi bi-thermometer-high"></i>
+                <h3>+1.5&deg;C</h3>
+                <p>Global average temperature rise since the pre-industrial era</p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="stat-card">
+                <i class="bi bi-droplet-half"></i>
+                <h3>2.2B</h3>
+                <p>People worldwide still lack access to safe drinking water</p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="stat-card">
+                <i class="bi bi-trash3"></i>
+                <h3>8M tons</h3>
+                <p>Plastic waste dumped into the ocean every year</p>
+              </div>
+            </div>
+            <div class="col">
+              <div class="stat-card">
+                <i class="bi bi-tree"></i>
+                <h3>10M ha</h3>
+                <p>Forest area lost annually due to deforestation</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CAUSES SECTION ============ -->
+  <section id="causes" class="section section-alt">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-eyebrow"><i class="bi bi-exclamation-triangle"></i> The Problem</span>
+        <h2 class="section-title">Major Environmental Issues</h2>
+        <p class="section-text mx-auto" style="max-width:640px">
+          These are some of the biggest challenges our planet is facing right now. Tap a card to learn more about each one.
+        </p>
+      </div>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+        <div class="col">
+          <div class="card cause-card h-100">
+            <div class="card-body text-center">
+              <i class="bi bi-cloud-lightning-rain-fill cause-icon"></i>
+              <h5 class="card-title">Climate Change</h5>
+              <p class="card-text">Rising temperatures are changing weather patterns worldwide.</p>
+              <button class="btn btn-sm btn-outline-eco" data-bs-toggle="modal" data-bs-target="#modalClimate">
+                <i class="bi bi-plus-circle"></i> Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card cause-card h-100">
+            <div class="card-body text-center">
+              <i class="bi bi-tree-fill cause-icon"></i>
+              <h5 class="card-title">Deforestation</h5>
+              <p class="card-text">Forests are cleared faster than they can regrow.</p>
+              <button class="btn btn-sm btn-outline-eco" data-bs-toggle="modal" data-bs-target="#modalDeforestation">
+                <i class="bi bi-plus-circle"></i> Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card cause-card h-100">
+            <div class="card-body text-center">
+              <i class="bi bi-recycle cause-icon"></i>
+              <h5 class="card-title">Plastic Pollution</h5>
+              <p class="card-text">Single-use plastics are piling up in landfills and oceans.</p>
+              <button class="btn btn-sm btn-outline-eco" data-bs-toggle="modal" data-bs-target="#modalPlastic">
+                <i class="bi bi-plus-circle"></i> Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card cause-card h-100">
+            <div class="card-body text-center">
+              <i class="bi bi-wind cause-icon"></i>
+              <h5 class="card-title">Air Pollution</h5>
+              <p class="card-text">Vehicle and factory emissions affect the air we all breathe.</p>
+              <button class="btn btn-sm btn-outline-eco" data-bs-toggle="modal" data-bs-target="#modalAir">
+                <i class="bi bi-plus-circle"></i> Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TAKE ACTION SECTION ============ -->
+  <section id="action" class="section">
+    <div class="container">
+      <div class="alert alert-eco d-flex align-items-center mb-5" role="alert">
+        <i class="bi bi-info-circle-fill flex-shrink-0"></i>
+        <div class="ms-3">
+          Small actions, done together, create big change. You don't need to be perfect &mdash; you just need to start.
+        </div>
+      </div>
+
+      <div class="text-center mb-5">
+        <span class="section-eyebrow"><i class="bi bi-hand-thumbs-up"></i> What You Can Do</span>
+        <h2 class="section-title">Simple Ways to Help</h2>
+      </div>
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 mb-5">
+        <div class="col">
+          <div class="action-item">
+            <i class="bi bi-bag-x"></i>
+            <h6>Reduce Plastic</h6>
+            <p>Bring your own bag and bottle instead of single-use plastic.</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="action-item">
+            <i class="bi bi-lightning-charge"></i>
+            <h6>Save Energy</h6>
+            <p>Turn off lights and unplug devices when they're not in use.</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="action-item">
+            <i class="bi bi-flower1"></i>
+            <h6>Plant a Tree</h6>
+            <p>Join or start a local tree-planting activity in your barangay.</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="action-item">
+            <i class="bi bi-arrow-repeat"></i>
+            <h6>Recycle &amp; Compost</h6>
+            <p>Separate biodegradable waste from recyclables at home.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <button class="btn btn-eco btn-lg" data-bs-toggle="modal" data-bs-target="#pledgeModal">
+          <i class="bi bi-pencil-square"></i> Take the Pledge
+        </button>
+        <p class="text-muted small mt-3">
+          <span id="pledgeCount">128</span> people have already taken the pledge this month.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GALLERY SECTION ============ -->
+  <section id="gallery" class="section section-alt">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-eyebrow"><i class="bi bi-images"></i> Gallery</span>
+        <h2 class="section-title">Snapshots of Change</h2>
+        <p class="section-text mx-auto" style="max-width:640px">
+          Illustrations created for this project representing everyday climate action. Click any image to view it larger.
+        </p>
+      </div>
+      <div class="row row-cols-2 row-cols-md-3 g-3">
+        <div class="col">
+          <button class="gallery-item" data-bs-toggle="modal" data-bs-target="#renewable-energy">
+            <img src="Feature-Renewable-Energy.webp" alt="Renewable energy illustration">
+            <span class="gallery-caption"><i class="bi bi-zoom-in"></i></span>
+          </button>
+        </div>
+        <div class="col">
+          <button class="gallery-item" data-bs-toggle="modal" data-bs-target="#recycling">
+            <img src="recycling.jpg" alt="Recycling illustration">
+            <span class="gallery-caption"><i class="bi bi-zoom-in"></i></span>
+          </button>
+        </div>
+        <div class="col">
+          <button class="gallery-item" data-bs-toggle="modal" data-bs-target="#planting-tree">
+            <img src="Planting-Trees.jpg" alt="Tree planting illustration">
+            <span class="gallery-caption"><i class="bi bi-zoom-in"></i></span>
+          </button>
+        </div>
+        <div class="col">
+          <button class="gallery-item" data-bs-toggle="modal" data-bs-target="#clean-water">
+            <img src="Clean-water.jpg" alt="Clean water illustration">
+            <span class="gallery-caption"><i class="bi bi-zoom-in"></i></span>
+          </button>
+        </div>
+        <div class="col">
+          <button class="gallery-item" data-bs-toggle="modal" data-bs-target="#wildlife">
+            <img src="Wildlife-Conservation-Reasons-to-Save-Wildlife.jpg" alt="Wildlife illustration">
+            <span class="gallery-caption"><i class="bi bi-zoom-in"></i></span>
+          </button>
+        </div>
+        <div class="col">
+          <button class="gallery-item" data-bs-toggle="modal" data-bs-target="#eco-friendly-transport">
+            <img src="Eco-friendly transport.jpg" alt="Eco-friendly transport illustration">
+            <span class="gallery-caption"><i class="bi bi-zoom-in"></i></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="contact" class="site-footer">
+    <div class="footer-accent"></div>
+    <div class="container">
+      <div class="row g-5">
+
+        <div class="col-lg-3">
+          <a class="footer-brand" href="#home">Green<span>Life</span></a>
+          <p class="footer-tagline">Environmental Awareness Campaign</p>
+          <p class="footer-desc">
+            A student-developed initiative for CCS114 &ndash; Web Technologies, built with the
+            Bootstrap framework.
+          </p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            <a href="#" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6">
+          <h6 class="footer-heading">Contact Us</h6>
+          <ul class="footer-links">
+            <li><a href=""><i class="bi bi-facebook"> </i>GreenLife</a></li>
+            <li><a href=""><i class="bi bi-instagram"> </i>green_life</a></li>
+            <li><a href=""><i class="bi bi-envelope-fill"></i> greenlife@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6">
+          <h6 class="footer-heading">Resources</h6>
+          <ul class="footer-links">
+            <li><a href="#about">Our Mission</a></li>
+            <li><a href="#causes">Learn the Causes</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-5">
+          <h6 class="footer-heading">Development Team</h6>
+          <p class="footer-meta">CCS114 &middot; Section 2IT&#8209;C &middot; Group 5</p>
+
+          <div class="roster">
+            <div class="roster-row">
+              <div class="roster-index">01</div>
+              <div class="roster-who">
+                <p class="roster-name">Riezel S. Solinas</p>
+                <span class="roster-role">Project Lead / Integrator</span>
+              </div>
+            </div>
+            <div class="roster-row">
+              <div class="roster-index">02</div>
+              <div class="roster-who">
+                <p class="roster-name">Ian Khurt P. Sison</p>
+                <span class="roster-role">UI/UX &amp; Layout Designer</span>
+              </div>
+            </div>
+            <div class="roster-row">
+              <div class="roster-index">03</div>
+              <div class="roster-who">
+                <p class="roster-name">Mar Jericho P. Retardo</p>
+                <span class="roster-role">UI/UX &amp; Layout Designer</span>
+              </div>
+            </div>
+            <div class="roster-row">
+              <div class="roster-index">04</div>
+              <div class="roster-who">
+                <p class="roster-name">Nicoz M. Paulo</p>
+                <span class="roster-role">Component Developer</span>
+              </div>
+            </div>
+            <div class="roster-row">
+              <div class="roster-index">05</div>
+              <div class="roster-who">
+                <p class="roster-name">Jonathan S. Vista</p>
+                <span class="roster-role">Content &amp; Documentation Lead</span>
+              </div>
+            </div>
+            <div class="roster-row">
+              <div class="roster-index">06</div>
+              <div class="roster-who">
+                <p class="roster-name">Cyrus James M. Tenorio</p>
+                <span class="roster-role">Content &amp; Documentation Lead</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <hr class="footer-divider">
+      <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 footer-bottom">
+        <p class="mb-0">&copy; 2026 GreenLife &mdash; University of Cabuyao, College of Computing Studies.</p>
+        <p class="mb-0">Built with <strong>Bootstrap 5</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- ============ MODALS ============ -->
+
+  <!-- Cause detail modals -->
+  <div class="modal fade" id="modalClimate" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-cloud-lightning-rain-fill"></i> Climate Change</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>Climate change refers to long-term shifts in temperature and weather patterns, largely driven by burning fossil fuels for energy, transportation, and industry.</p>
+          <p class="mb-2"><strong>Quick facts:</strong></p>
+          <ul>
+            <li>The last decade was the warmest on record.</li>
+            <li>Rising temperatures intensify storms, floods, and droughts.</li>
+            <li>Switching to renewable energy is one of the most effective solutions.</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-eco" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalDeforestation" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-tree-fill"></i> Deforestation</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>Deforestation is the large-scale removal of trees, often to make way for agriculture, logging, or urban development.</p>
+          <p class="mb-2"><strong>Quick facts:</strong></p>
+          <ul>
+            <li>Forests absorb roughly a third of global carbon emissions.</li>
+            <li>Deforestation destroys habitats and reduces biodiversity.</li>
+            <li>Reforestation and responsible sourcing can help reverse the damage.</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-eco" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalPlastic" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-recycle"></i> Plastic Pollution</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>Plastic waste that isn't properly disposed of often ends up in rivers and oceans, where it can take hundreds of years to break down.</p>
+          <p class="mb-2"><strong>Quick facts:</strong></p>
+          <ul>
+            <li>Most plastic ever produced still exists somewhere on Earth.</li>
+            <li>Marine animals often mistake plastic for food.</li>
+            <li>Refusing single-use plastic is one of the easiest habits to start.</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-eco" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalAir" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-wind"></i> Air Pollution</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p>Air pollution comes from vehicle exhaust, factory emissions, and burning waste, and it affects both human health and the climate.</p>
+          <p class="mb-2"><strong>Quick facts:</strong></p>
+          <ul>
+            <li>Poor air quality is linked to respiratory illnesses.</li>
+            <li>Public transport and carpooling help cut emissions.</li>
+            <li>Planting trees in urban areas can help filter the air.</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-eco" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pledge modal -->
+  <div class="modal fade" id="pledgeModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-pencil-square"></i> Take the GreenLife Pledge</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <form id="pledgeForm" class="needs-validation" novalidate>
+          <div class="modal-body">
+            <p class="text-muted">Commit to one small habit that helps the environment. It only takes a minute.</p>
+            <div class="mb-3">
+              <label for="pledgeName" class="form-label">Your Name</label>
+              <input type="text" class="form-control" id="pledgeName" required>
+              <div class="invalid-feedback">Please enter your name.</div>
+            </div>
+            <div class="mb-3">
+              <label for="pledgeAction" class="form-label">Choose your pledge</label>
+              <select class="form-select" id="pledgeAction" required>
+                <option value="" selected disabled>Select an action&hellip;</option>
+                <option>Reduce single-use plastic</option>
+                <option>Save energy at home</option>
+                <option>Plant a tree</option>
+                <option>Recycle regularly</option>
+                <option>Use eco-friendly transport</option>
+              </select>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="pledgeAgree" required>
+              <label class="form-check-label" for="pledgeAgree">
+                I commit to trying this for the next 30 days.
+              </label>
+              <div class="invalid-feedback">Please confirm your commitment.</div>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-eco" data-bs-dismiss="modal">Cancel</button>
+            <button type="submit" class="btn btn-eco"><i class="bi bi-check-circle"></i> Submit Pledge</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox modals for gallery -->
+  <div class="modal fade" id="renewable-energy" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-image"></i> Renewable Energy Sources </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img id="lightboxImg" src="Feature-Renewable-Energy.webp" alt="Renewable Energy" class="img-fluid rounded mb-3">
+          <p id="lightboxCaption" class="text-muted mb-0">Clean energy like hydropower, wind, and biomass is replacing fossil fuels to power our lives without polluting the planet.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="recycling" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-image"></i> Recycling </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img id="lightboxImg" src="recycling.jpg" alt="Recycling" class="img-fluid rounded mb-3">
+          <p id="lightboxCaption" class="text-muted mb-0">Sorting and reusing materials like plastic keeps waste out of landfills and reduces the need to extract new raw resources.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="planting-tree" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-image"></i> Planting Trees </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img id="lightboxImg" src="Planting-Trees.jpg" alt="Planting Trees" class="img-fluid rounded mb-3">
+          <p id="lightboxCaption" class="text-muted mb-0">Planting trees restores forests, absorbs carbon dioxide from the atmosphere, and helps rebuild habitats for wildlife.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="clean-water" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-image"></i> Clean Water </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img id="lightboxImg" src="Clean-water.jpg" alt="Clean Water" class="img-fluid rounded mb-3">
+          <p id="lightboxCaption" class="text-muted mb-0">Protecting rivers and waterways from pollution ensures healthy ecosystems and safe drinking water for communities and wildlife alike.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="wildlife" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-image"></i> WildLife </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img id="lightboxImg" src="Wildlife-Conservation-Reasons-to-Save-Wildlife.jpg" alt="WildLife" class="img-fluid rounded mb-3">
+          <p id="lightboxCaption" class="text-muted mb-0">Preserving biodiversity and natural habitats helps protect endangered species and keeps ecosystems balanced and resilient.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="eco-friendly-transport" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-image"></i> Eco-Friendly Transport </h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img id="lightboxImg" src="Eco-friendly transport.jpg" alt="Eco-friendly Transport" class="img-fluid rounded mb-3">
+          <p id="lightboxCaption" class="text-muted mb-0">Choosing biking and walking over cars for short trips cuts carbon emissions and promotes healthier, more sustainable communities.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
